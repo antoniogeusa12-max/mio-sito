@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --carta: #eceeeb;
+  --inchiostro: #23262a;
+  --pietra: #8a8f8a;
+  --muschio: #3f5a4f;
+}
+
+@theme inline {
+  --color-carta: var(--carta);
+  --color-inchiostro: var(--inchiostro);
+  --color-pietra: var(--pietra);
+  --color-muschio: var(--muschio);
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+body {
+  background: var(--carta);
+  color: var(--inchiostro);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.01em; }
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--muschio);
+  outline-offset: 3px;
+}
