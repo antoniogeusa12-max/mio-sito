@@ -11,11 +11,11 @@ export type Opera = {
 export const opere: Opera[] = [
 
   {
-    slug: "rosone-01",
+    slug: "rosone-uno",
     titolo: "Rosone 1",
     anno: 2025,
     tecnica: "Pietra leccese incisa",
     descrizione: "Scrivi qui la descrizione dell'opera.",
-    immagine: "/opere/rosone-01.jpg",
+    immagine: "/opere/rosone-uno.jpg",
   },
   ];
