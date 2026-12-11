@@ -22,7 +22,7 @@ export default function Home() {
             </Link>
           </div>
         </div>
-        <Image src={opere[0].immagine} alt={opere[0].titolo} width={600} height={600} className="w-full" />
+        <Image src={opere[0].immagini[0]} alt={opere[0].titolo} width={600} height={600} className="w-full" />
       </section>
     </>
   );
